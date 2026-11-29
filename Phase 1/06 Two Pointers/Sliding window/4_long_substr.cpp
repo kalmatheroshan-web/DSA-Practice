@@ -31,12 +31,13 @@ int ll_sub2(string s) {
 
     while (r < n) {
         char ele = s[r];
-        if (m[ele] != -1 && (l <= m[ele]))
-            l = m[ele] + 1;
+        int occur_inx = m[ele];
+        if (occur_inx != -1 && (l <= occur_inx))
+            l = occur_inx + 1;
 
         int len = r - l + 1;
         maxi = max(len, maxi);
-        m[ele] = r++;
+        occur_inx = r++;
     }
 
     return maxi;

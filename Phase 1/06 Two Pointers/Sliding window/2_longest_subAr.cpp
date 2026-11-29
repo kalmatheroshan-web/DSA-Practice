@@ -71,7 +71,7 @@ int longestSubarrayOptimized(const vector<int> &arr, int k) {
 }
 
 int main() {
-    vector<int> arr = { 2, 5, 1, 7, 10 };
+    vector<int> arr = { 2, 5, 1, 7, 10, 1, 2, 4, 5 };
     int k = 14;
 
     cout << "Brute Force : " << longestSubarrayBrute(arr, k) << endl;
